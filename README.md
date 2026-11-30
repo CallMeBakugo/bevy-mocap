@@ -1,13 +1,13 @@
 # Bevy Facial Mocap
 
-This is a project build for storyteller.ai, to provide support for importing ARKit data into bevy, and using it to drive shape keys.
+This Bevy plugin was built for Storyteller to animate characters from ARKit facial motion capture. It loads recorded tracking data and maps face movements to a model’s shape keys.
 
 ## Install
 
 Add this to your dependencies alongside bevy:
 ```toml
 bevy = "0.12"
-bevy-facial-mocap = { git = "https://github.com/caladluin/bevy-facial-mocap" } #TODO - once ownership of the repo transfers, set this to the correct repository
+bevy-facial-mocap = { git = "https://github.com/CallMeBakugo/bevy-mocap" }
 ```
 
 If you add the `file_watcher` feature to bevy, this also supports hot reloading:
